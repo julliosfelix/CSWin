@@ -1,5 +1,7 @@
 # CSWin - Control Smartphone on Windows 📱💻
 
+> Índice documental: [DOCUMENTATION-INDEX.md](DOCUMENTATION-INDEX.md)
+
 Ferramenta inteligente e automática para espelhar e controlar seu Android no Windows via Scrcpy.
 Diferente de soluções comuns, o **CSWin** gerencia a conexão ADB automaticamente, memoriza seu dispositivo e recupera a conexão Wi-Fi sozinho.
 
