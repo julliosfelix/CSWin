@@ -7,6 +7,7 @@
 | Documento | Finalidade |
 |---|---|
 | `README.md` | Fonte principal de uso, instalação, execução em desenvolvimento, compilação e criação do instalador. |
+| `LICENSE` | Texto legal da licença distribuída junto com o projeto. |
 | `DOCUMENTATION-INDEX.md` | Mapa e classificação da documentação do repositório. |
 
 ## COMPLEMENTAR
